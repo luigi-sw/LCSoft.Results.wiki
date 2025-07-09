@@ -1,8 +1,8 @@
-# 🧩 Result Pattern – Overview
+# Result Pattern – Overview
 
 Welcome to the Result Pattern documentation. This pattern helps you write explicit, expressive, and reliable code for handling success/failure flows without relying on exceptions or null checks.
 
-## 📌 What is the Result Pattern?
+## What is the Result Pattern?
 
 The Result Pattern is a design pattern used to represent the outcome of an operation. It encapsulates both success values and failure states, usually without throwing exceptions.
 
@@ -18,7 +18,7 @@ public class Result<T>
 ```
 This allows developers to handle outcomes with predictability and clarity.
 
-## ✅ When Should You Use the Result Pattern?
+## When Should You Use the Result Pattern?
 
 | Use Case                                  | Why It's a Good Fit                                 |
 |-------------------------------------------|-----------------------------------------------------|
@@ -28,7 +28,7 @@ This allows developers to handle outcomes with predictability and clarity.
 | Domain-driven design (DDD) and CQRS       | Encapsulates decisions and feedback from actions    |
 | Fluent error handling and fallback logic  | Supports `.Match()`, `.OnSuccess()`, etc.           |
 
-## 💡 Benefits of the Result Pattern
+## Benefits of the Result Pattern
 * Predictable Control Flow
   You know when something failed — no surprises from uncaught exceptions.
 * Improved Readability
@@ -38,7 +38,7 @@ This allows developers to handle outcomes with predictability and clarity.
 * Composable Operations
   Chain together dependent operations with .Bind() or .Map().
 
-## 📦 Typical Structure
+## Typical Structure
 ```csharp
 var result = DoSomething();
 
@@ -54,7 +54,7 @@ else
 }
 ```
 
-## 🔁 Functional Usage (Fluent APIs)
+## Functional Usage (Fluent APIs)
 The pattern supports functional composition:
 
 ```csharp
@@ -67,14 +67,14 @@ result
     );
 ```
 
-## 🧠 Theoretical Background
+## Theoretical Background
 This pattern comes from functional programming concepts like:
 
 * Monads (Result<T> is similar to Option, Either, etc.)
 * Railway-Oriented Programming: Each function either succeeds or fails and feeds into the next.
 * Explicit Error Handling: Prefers returning structured types over throwing exceptions.
 
-## ⚠️ Exceptions vs. Result
+## Exceptions vs. Result
 
 
 | Use When...                                | Use...          |
@@ -82,7 +82,7 @@ This pattern comes from functional programming concepts like:
 | Failures are rare and unexpected           | Exceptions      |
 | Failures are expected (e.g., validation)   | Result pattern  |
 
-## 🔗 See Also
+## See Also
 * Map<TDest>()
 * Bind()
 * OnSuccess() / OnFailure()
