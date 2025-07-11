@@ -102,9 +102,11 @@ else
 
 ## Theoretical Background
 
+Read more: [Theoretical Background of the Result Pattern](https://github.com/luigi-sw/LCSoft.Results/wiki/Theoretical-Background-of-the-Result-Pattern)
 
 ## Exceptions vs. Result
 
+Read more: [Exceptions vs Result Pattern](https://github.com/luigi-sw/LCSoft.Results/wiki/Exceptions-vs-Result-Pattern)
 
 | Use When...                                | Use...          |
 |--------------------------------------------|-----------------|
@@ -112,7 +114,5 @@ else
 | Failures are expected (e.g., validation)   | Result pattern  |
 
 ## See Also
-* Map<TDest>()
-* Bind()
-* OnSuccess() / OnFailure()
-* Result vs Exceptions
+* [Theoretical Background of the Result Pattern](https://github.com/luigi-sw/LCSoft.Results/wiki/Theoretical-Background-of-the-Result-Pattern)
+* [Exceptions vs Result Pattern](https://github.com/luigi-sw/LCSoft.Results/wiki/Exceptions-vs-Result-Pattern)
