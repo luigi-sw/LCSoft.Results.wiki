@@ -19,6 +19,13 @@ Failure/Error: Contains error information
 
 ### Implementation Examples
 ```csharp
+public class Result
+{
+    public bool IsSuccess { get; }
+    public string? Error { get; }
+}
+```
+```csharp
 public class Result<T>
 {
     public bool IsSuccess { get; }
