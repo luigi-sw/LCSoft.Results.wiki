@@ -14,8 +14,8 @@ Instead of using exceptions or special return values to indicate failure, the Re
 ### Basic Structure
 A Result type typically has two variants:
 
-Success/Ok: Contains the successful result value
-Failure/Error: Contains error information
+- Success/Ok: Contains the successful result value
+- Failure/Error: Contains error information
 
 ### Implementation Examples
 ```csharp
